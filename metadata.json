@@ -1,0 +1,8 @@
+
+{
+  "name": "হিসাব কিতাব - Expense Tracker",
+  "description": "A premium, modern, and fully localized Expense & Income tracking application with interactive charts and local storage persistence, designed specifically for Bangla-speaking users.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
